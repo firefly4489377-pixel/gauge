@@ -1,0 +1,16 @@
+{
+  "%Ln cores": { "one": "%Ln ядро", "few": "%Ln ядра", "many": "%Ln ядер", "other": "%Ln ядра" },
+  "CPU": "ЦП",
+  "Gauge cannot read /proc on this machine.": "Gauge не может прочитать /proc на этой машине.",
+  "Live": "Активно",
+  "Memory": "Память",
+  "Network": "Сеть",
+  "Pause or resume the readings": "Приостановить или продолжить наблюдение",
+  "Paused": "Пауза",
+  "Quit": "Выйти",
+  "Read again now": "Прочитать сейчас",
+  "Show or hide the shortcuts": "Показать или скрыть сочетания клавиш",
+  "Space pause · R refresh · ? shortcuts · Q quit": "Space пауза · R обновить · ? сочетания · Q выход",
+  "Swap": "Подкачка",
+  "Total": "Всего"
+}

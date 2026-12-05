@@ -1,0 +1,16 @@
+{
+  "%Ln cores": { "one": "%Ln kerne", "other": "%Ln kerner" },
+  "CPU": "CPU",
+  "Gauge cannot read /proc on this machine.": "Gauge kan ikke læse /proc på denne maskine.",
+  "Live": "Live",
+  "Memory": "Hukommelse",
+  "Network": "Netværk",
+  "Pause or resume the readings": "Sæt målingerne på pause eller fortsæt",
+  "Paused": "På pause",
+  "Quit": "Afslut",
+  "Read again now": "Læs igen nu",
+  "Show or hide the shortcuts": "Vis eller skjul genvejene",
+  "Space pause · R refresh · ? shortcuts · Q quit": "Space pause · R opdater · ? genveje · Q afslut",
+  "Swap": "Swap",
+  "Total": "I alt"
+}

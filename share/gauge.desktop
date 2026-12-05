@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Gauge
+Comment=Watch the machine's load: CPU, memory, network
+Comment[da]=Hold øje med maskinens belastning: CPU, hukommelse, netværk
+Comment[ru]=Следит за нагрузкой машины: процессор, память, сеть
+Exec=gauge %f
+Icon=gauge
+Terminal=false
+Categories=Utility;
+StartupWMClass=gauge

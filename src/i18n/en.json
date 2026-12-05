@@ -1,0 +1,16 @@
+{
+  "%Ln cores": { "one": "%Ln core", "other": "%Ln cores" },
+  "CPU": "CPU",
+  "Gauge cannot read /proc on this machine.": "Gauge cannot read /proc on this machine.",
+  "Live": "Live",
+  "Memory": "Memory",
+  "Network": "Network",
+  "Pause or resume the readings": "Pause or resume the readings",
+  "Paused": "Paused",
+  "Quit": "Quit",
+  "Read again now": "Read again now",
+  "Show or hide the shortcuts": "Show or hide the shortcuts",
+  "Space pause · R refresh · ? shortcuts · Q quit": "Space pause · R refresh · ? shortcuts · Q quit",
+  "Swap": "Swap",
+  "Total": "Total"
+}
